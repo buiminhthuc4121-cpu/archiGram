@@ -1,0 +1,275 @@
+[
+  {
+    "id": "pat:pat_01.png",
+    "name": "01 · Sọc Chéo 45° (Hatch)",
+    "url": "/textures/pat_01.png",
+    "w": 440,
+    "h": 276
+  },
+  {
+    "id": "pat:pat_05.png",
+    "name": "02 · Sọc Chữ V Đứng (Chevron)",
+    "url": "/textures/pat_05.png",
+    "w": 512,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_04.png",
+    "name": "03 · Lưới Ô Vuông (Grid)",
+    "url": "/textures/pat_04.png",
+    "w": 512,
+    "h": 341
+  },
+  {
+    "id": "pat:pat_03.png",
+    "name": "04 · Lưới Chấm Mảnh (Dot Matrix)",
+    "url": "/textures/pat_03.png",
+    "w": 512,
+    "h": 334
+  },
+  {
+    "id": "pat:pat_33.png",
+    "name": "05 · Hạt Bê Tông / Terrazzo (Speckle)",
+    "url": "/textures/pat_33.png",
+    "w": 512,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_19.png",
+    "name": "06 · Nền Vải / Bê Tông Xám (Fabric)",
+    "url": "/textures/pat_19.png",
+    "w": 512,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_23.png",
+    "name": "07 · Đường Đồng Mức Địa Hình (Contour)",
+    "url": "/textures/pat_23.png",
+    "w": 512,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_24.png",
+    "name": "08 · Sóng Lượn Mảnh (Wave Lines)",
+    "url": "/textures/pat_24.png",
+    "w": 512,
+    "h": 471
+  },
+  {
+    "id": "pat:pat_12.png",
+    "name": "09 · Sóng Nước Kem Nhạt (Soft Wave)",
+    "url": "/textures/pat_12.png",
+    "w": 512,
+    "h": 507
+  },
+  {
+    "id": "pat:pat_09.png",
+    "name": "10 · Vảy Sóng Nước Đen (Seigaiha)",
+    "url": "/textures/pat_09.png",
+    "w": 512,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_10.png",
+    "name": "11 · Vảy Sóng Xanh Đậm (Indigo Wave)",
+    "url": "/textures/pat_10.png",
+    "w": 512,
+    "h": 474
+  },
+  {
+    "id": "pat:pat_11.png",
+    "name": "12 · Vảy Sóng Xanh Nhạt (Sky Wave)",
+    "url": "/textures/pat_11.png",
+    "w": 427,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_06.png",
+    "name": "13 · Vòng Đồng Tâm Xoáy (Concentric)",
+    "url": "/textures/pat_06.png",
+    "w": 509,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_16.png",
+    "name": "14 · Gạch Xây Mạch Nhỏ (Running Bond)",
+    "url": "/textures/pat_16.png",
+    "w": 501,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_17.png",
+    "name": "15 · Gạch Xây Nét Đậm (Brick Wall)",
+    "url": "/textures/pat_17.png",
+    "w": 512,
+    "h": 419
+  },
+  {
+    "id": "pat:pat_25.png",
+    "name": "16 · Đá Ốp Thanh Mảnh (Thin Ashlar)",
+    "url": "/textures/pat_25.png",
+    "w": 512,
+    "h": 500
+  },
+  {
+    "id": "pat:pat_21.png",
+    "name": "17 · Gạch Khóa Lồng Đèn (Interlock)",
+    "url": "/textures/pat_21.png",
+    "w": 473,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_18.png",
+    "name": "18 · Đá / Gỗ Đan Rổ (Basketweave)",
+    "url": "/textures/pat_18.png",
+    "w": 512,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_02.png",
+    "name": "19 · Đan Chéo Xương Cá (Herringbone)",
+    "url": "/textures/pat_02.png",
+    "w": 512,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_13.png",
+    "name": "20 · Xương Cá Xanh Ngọc (Teal Chevron)",
+    "url": "/textures/pat_13.png",
+    "w": 512,
+    "h": 354
+  },
+  {
+    "id": "pat:pat_36.png",
+    "name": "21 · Xương Cá Vàng Nhạt (Gold Chevron)",
+    "url": "/textures/pat_36.png",
+    "w": 208,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_07.png",
+    "name": "22 · Hình Học Đan Lưới (Geometric Weave)",
+    "url": "/textures/pat_07.png",
+    "w": 449,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_27.png",
+    "name": "23 · Gấp Khúc Chéo Đậm (Zigzag Rib)",
+    "url": "/textures/pat_27.png",
+    "w": 512,
+    "h": 295
+  },
+  {
+    "id": "pat:pat_28.png",
+    "name": "24 · Lục Giác Gấp Khúc (Hex Rib)",
+    "url": "/textures/pat_28.png",
+    "w": 332,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_20.png",
+    "name": "25 · Lập Phương Isometric (Cube)",
+    "url": "/textures/pat_20.png",
+    "w": 456,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_30.png",
+    "name": "26 · Lục Giác Isometric (Hex Cube)",
+    "url": "/textures/pat_30.png",
+    "w": 450,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_26.png",
+    "name": "27 · Lục Giác Nhạt (Light Hex)",
+    "url": "/textures/pat_26.png",
+    "w": 512,
+    "h": 242
+  },
+  {
+    "id": "pat:pat_34.png",
+    "name": "28 · Tổ Ong Vàng Nhạt (Honeycomb)",
+    "url": "/textures/pat_34.png",
+    "w": 230,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_22.png",
+    "name": "29 · Lưới Quả Trám (Diamond Mesh)",
+    "url": "/textures/pat_22.png",
+    "w": 512,
+    "h": 502
+  },
+  {
+    "id": "pat:pat_08.png",
+    "name": "30 · Quả Trám Đồng Tâm Nhạt (Diamond)",
+    "url": "/textures/pat_08.png",
+    "w": 512,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_29.png",
+    "name": "31 · Quả Trám Đồng Tâm Đậm (Op-Art)",
+    "url": "/textures/pat_29.png",
+    "w": 512,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_31.png",
+    "name": "32 · Sao Bát Giác (Octagram)",
+    "url": "/textures/pat_31.png",
+    "w": 512,
+    "h": 256
+  },
+  {
+    "id": "pat:pat_15.png",
+    "name": "33 · Hoa Văn Gạch Bông (Tile)",
+    "url": "/textures/pat_15.png",
+    "w": 512,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_35.png",
+    "name": "34 · Vòng Tròn Giao Nhau (Circle Grid)",
+    "url": "/textures/pat_35.png",
+    "w": 224,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_37.png",
+    "name": "35 · Chữ I Đan Khóa (Trellis)",
+    "url": "/textures/pat_37.png",
+    "w": 205,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_38.png",
+    "name": "36 · Tam Giác Đan Chéo (Lattice)",
+    "url": "/textures/pat_38.png",
+    "w": 213,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_39.png",
+    "name": "37 · Mạng Tam Giác Đứng (Tri-Grid)",
+    "url": "/textures/pat_39.png",
+    "w": 171,
+    "h": 512
+  },
+  {
+    "id": "pat:pat_14.png",
+    "name": "38 · Viền Xích Ngang (Chain Strip)",
+    "url": "/textures/pat_14.png",
+    "w": 512,
+    "h": 70
+  },
+  {
+    "id": "pat:pat_32.png",
+    "name": "39 · Nền Đen Tuyền (Solid)",
+    "url": "/textures/pat_32.png",
+    "w": 164,
+    "h": 328
+  }
+]
